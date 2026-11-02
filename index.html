@@ -1220,6 +1220,31 @@ font-size:12px;
 font-weight:400
 }
 
+.apk-download{
+display:inline-flex;
+align-items:center;
+gap:10px;
+margin:0 auto 6px;
+padding:12px 22px;
+border-radius:var(--radius-sm);
+background:var(--glass-bg);
+border:1px solid var(--glass-border);
+box-shadow:var(--shadow);
+color:var(--text);
+font-size:14px;
+font-weight:600;
+text-decoration:none;
+-webkit-backdrop-filter:blur(12px);
+backdrop-filter:blur(12px)
+}
+.apk-download:active{transform:scale(.97)}
+.apk-note{
+display:block;
+margin-top:6px;
+font-size:11px;
+color:var(--text-dim)
+}
+
 @keyframes fadeInDown{
 from{opacity:0;transform:translateY(-20px)}
 to{opacity:1;transform:translateY(0)}
@@ -1677,6 +1702,10 @@ margin-bottom:14px
 </main>
 
 <footer>
+  <a class="apk-download" href="downloads/havashenas.apk" download="havashenas.apk">
+    📲 دانلود اپلیکیشن اندروید
+  </a>
+  <span class="apk-note">نسخه‌ی اندروید ۷ به بالا · حدود ۷ مگابایت</span>
   <div
     id="footerTapZone"
     style="opacity:.6;padding:14px;display:inline-block">
